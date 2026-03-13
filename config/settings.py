@@ -1,0 +1,10 @@
+from pathlib import Path
+
+DATA_PATH = Path("data")
+RAW_DATA_PATH = DATA_PATH / "raw"
+PROCESSED_DATA_PATH = DATA_PATH / "processed"
+
+DOWNLOAD_START_DATE = "2002-01-01"
+BACKTEST_START_DATE = "2003-01-31"
+
+END_DATE = "2026-03-09"

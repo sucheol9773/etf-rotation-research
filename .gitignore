@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+config/data_config.py
+data/raw/
+data/factors/
+data/processed/
+data/cache/
+
+.ipynb

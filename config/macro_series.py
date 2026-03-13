@@ -1,0 +1,6 @@
+MACRO_SERIES = {
+    "CPIAUCSL": "CPIAUCSL",
+    "INDPRO": "INDPRO",
+    "UNRATE": "UNRATE",
+    "FEDFUNDS": "FEDFUNDS",
+}
